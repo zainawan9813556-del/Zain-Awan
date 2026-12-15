@@ -1,0 +1,6 @@
+{
+  "name": "Jinnah School",
+  "description": "School management app for Muhammad Ali Jinnah School System Chakwal with Student, Parent, Teacher, and Admin portals, Urdu & English support, and Firebase backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
